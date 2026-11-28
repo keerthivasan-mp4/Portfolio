@@ -137,7 +137,7 @@ const Contact: React.FC = () => {
     "group-hover:text-accent group-focus-visible:text-accent";
 
   return (
-    <section id="contact" className="bg-bg text-text py-20 px-6 md:px-16 lg:px-24">
+    <section id="contact" className="bg-bg text-text py-20 px-6 md:px-16 lg:px-24  border-2 border-amber-50">
       <div className="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-12 lg:gap-20 items-start">
 
         {/* Left Column: Heading & Description */}
@@ -170,7 +170,7 @@ const Contact: React.FC = () => {
                 <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
                 <path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1"></path>
               </svg>
-              <span aria-live="polite" className="text-xs text-accent ml-1 min-w-14">
+              <span aria-live="polite" className="text-xs text-accent  ">
                 {copied ? "Copied!" : ""}
               </span>
             </div>
@@ -222,8 +222,8 @@ const Contact: React.FC = () => {
 
       </div>
 
-      <div className='text-center mt-8'>
-        <p>Inspired from   <a href="https://www.linkedin.com/in/todordimov/">Todor Dimov</a>  </p>
+      <div className='text-center mt-16'>
+        <p className='font-medium text-xl' >Inspired from   <a href="https://www.linkedin.com/in/todordimov/">Todor Dimov</a>  </p>
       </div>
     </section>
   );
