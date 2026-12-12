@@ -4,7 +4,7 @@ export const projectsData = [
     id: 4,
     title: "Portfolio Website",
     description: "A responsive developer portfolio built with React, TypeScript, and custom CSS Grid layouts.",
-    image: "src/assets/portfolio_img.png",
+    image: "src/assets/portfolio_img.webp",
     techStack: ["React", "TypeScript", "CSS Grid"],
     liveLink: "#",
     githubLink: "https://github.com/yourusername/portfolio"
@@ -13,7 +13,7 @@ export const projectsData = [
     id: 1,
     title: "Game-Hub",
     description: "A video game discovery web app that helps users find games based on platform, genre, and ratings.",
-    image: "src/assets/demo.png", // or your image path
+    image: "src/assets/demo.webp", // or your image path
     techStack: ["React", "TypeScript", "Zustand", "CSS"],
     liveLink: "https://game-hub-ashy-xi.vercel.app/",
     githubLink: "https://github.com/keerthivasan-mp4/GameHub"
@@ -22,7 +22,7 @@ export const projectsData = [
     id: 2,
     title: "Music Recommendation APP",
     description: "Built a Muisc recommender system, that recommends song based on content based filtering,",
-    image: "src/assets/musicRecommend.png",
+    image: "src/assets/musicRecommend.webp",
     techStack: ["React", "TypeScript", "tailwindCSS"],
     Drive_Link: "#",
     githubLink: "https://github.com/keerthivasan-mp4/Music_recommender"

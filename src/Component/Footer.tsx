@@ -137,7 +137,7 @@ const Contact: React.FC = () => {
     "group-hover:text-accent group-focus-visible:text-accent";
 
   return (
-    <section id="contact" className="bg-bg text-text py-20 px-6 md:px-16 lg:px-24  border-2 border-amber-50">
+    <section id="contact" className="bg-bg text-text py-20 px-6 md:px-16 lg:px-24  border-amber-50">
       <div className="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-12 lg:gap-20 items-start">
 
         {/* Left Column: Heading & Description */}
