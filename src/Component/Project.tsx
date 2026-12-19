@@ -26,7 +26,8 @@ export default function Project(){
                   src={project.image}
                   alt={project.title}
                   className="h-full w-full object-cover"
-                  loading="lazy"
+                  loading="lazy"  
+                  decoding="async"
                 />
               </div>
 
